@@ -1,0 +1,6 @@
+MATHQUEST ADVENTURES es un videojuego educativo diseñado para enseñar MATEMÁTICAS a estudiantes de primaria a través de una experiencia inmersiva y muy emocionante. La historia se desarrolla en NUMERALIA, un mundo lleno de misterios, desafíos y personajes fascinantes que guiarán a los jugadores en su aprendizaje.
+El protagonista de esta aventura es ALEX, un/a JOVEN EXPLORADOR/A VALIENTE Y CURIOSO/A DE 10 AÑOS CON CABELLO AZUL Y UNA MOCHILA MÁGICA, cuya misión es RESTAURAR EL EQUILIBRIO MATEMÁTICO DEL REINO DE NUMERALIA.
+El jugador podrá EXPLORAR MUNDOS TEMÁTICOS, RESOLVER PUZZLES NUMÉRICOS Y ECUACIONES, y enfrentarse a PROBLEMAS DE LÓGICA, CÁLCULO MENTAL y GEOMETRÍA INTERACTIVA. El sistema de progreso se basa en la maestría de conceptos matemáticos específicos (SUMA, RESTA, MULTIPLICACIÓN, DIVISIÓN, etc.), con retroalimentación inmediata.
+El juego se desarrollará usando UNITY 3D CON C# y tendrá soporte para PC, TABLETS Y NAVEGADORES WEB, con características como MODO OFFLINE y ACCESIBILIDAD.
+
+
